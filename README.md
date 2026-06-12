@@ -25,7 +25,7 @@ Below are specific conversation simulations mapped directly to the system platfo
 * **User Utterance:** *"Hello Hi Start Finance help I need finance assistance"*
 * **Intent Mapped:** `Welcome_Finance`
 
-![Welcome Finance Intent](WhatsApp Image 2026-06-12 at 03.00.05 (1).jpeg)
+![Welcome Finance Intent Screenshot](welcome.jpg)
 
 * **Agent Response:** Provides an onboarding menu offering guidance across investment metrics, loan configurations, credit analysis, and financial ratios.
 
@@ -33,7 +33,7 @@ Below are specific conversation simulations mapped directly to the system platfo
 * **User Utterance:** *"Investment Intent"*
 * **Intent Mapped:** `ROI_Intent`
 
-![ROI Intent](WhatsApp Image 2026-06-12 at 03.00.04 (1).jpeg)
+![ROI Intent Screenshot](roi.jpg)
 
 * **Agent Response:** > ROI means Return on Investment. It shows how much profit you earn from an investment.
   > **Formula:** ROI = (Net Profit / Investment Cost) × 100
@@ -43,7 +43,7 @@ Below are specific conversation simulations mapped directly to the system platfo
 * **User Utterance:** *"Loan Intent"*
 * **Intent Mapped:** `Loan_Advisor`
 
-![Loan Advisor Intent](WhatsApp Image 2026-06-12 at 03.00.05.jpeg)
+![Loan Advisor Intent Screenshot](loan.jpg)
 
 * **Agent Response:** Categorizes loan products by intent (e.g., Buying a house → Home Loan; Higher studies → Education Loan) and prompts the user for monthly income metrics to evaluate basic affordability.
 
@@ -51,7 +51,7 @@ Below are specific conversation simulations mapped directly to the system platfo
 * **User Utterance:** *"how to calculate emi"*
 * **Intent Mapped:** `EMI_Calculator`
 
-![EMI Calculator Intent](WhatsApp Image 2026-06-12 at 03.00.04.jpeg)
+![EMI Calculator Intent Screenshot](emi.jpg)
 
 * **Agent Response:** Outlines monthly amortization dynamics. Employs real-world lookup values (e.g., a sample principal of ₹10,00,000 at 9% interest for 10 years maps to an estimated monthly payment of ~₹12,668).
 
@@ -59,7 +59,7 @@ Below are specific conversation simulations mapped directly to the system platfo
 * **User Utterance:** *"credit score"*
 * **Intent Mapped:** `Credit_Score_Advisor`
 
-![Credit Score Advisor Intent](WhatsApp Image 2026-06-12 at 03.00.05 (2).jpeg)
+![Credit Score Advisor Intent Screenshot](credit.jpg)
 
 * **Agent Response:** Returns tier brackets utilized by lending institutions:
   * **Excellent:** 750 and above
