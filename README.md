@@ -25,7 +25,8 @@ Below are specific conversation simulations mapped directly to the system platfo
 * **User Utterance:** *"Hello Hi Start Finance help I need finance assistance"*
 * **Intent Mapped:** `Welcome_Finance`
 
-![Welcome Finance Intent Screenshot](welcome.jpg)
+<img width="1600" height="900" alt="welcome jpg" src="https://github.com/user-attachments/assets/b4b26a05-4428-4be6-bc46-9eb10f1869b1" />
+
 
 * **Agent Response:** Provides an onboarding menu offering guidance across investment metrics, loan configurations, credit analysis, and financial ratios.
 
@@ -33,7 +34,8 @@ Below are specific conversation simulations mapped directly to the system platfo
 * **User Utterance:** *"Investment Intent"*
 * **Intent Mapped:** `ROI_Intent`
 
-![ROI Intent Screenshot](roi.jpg)
+<img width="1600" height="900" alt="roi jpg" src="https://github.com/user-attachments/assets/f4bdc394-55a4-4925-9b29-3b3a2c4706c8" />
+
 
 * **Agent Response:** > ROI means Return on Investment. It shows how much profit you earn from an investment.
   > **Formula:** ROI = (Net Profit / Investment Cost) × 100
@@ -43,7 +45,8 @@ Below are specific conversation simulations mapped directly to the system platfo
 * **User Utterance:** *"Loan Intent"*
 * **Intent Mapped:** `Loan_Advisor`
 
-![Loan Advisor Intent Screenshot](loan.jpg)
+<img width="1600" height="900" alt="loan jpg" src="https://github.com/user-attachments/assets/4c8061e9-37c1-4126-8f6b-4f405eee312f" />
+
 
 * **Agent Response:** Categorizes loan products by intent (e.g., Buying a house → Home Loan; Higher studies → Education Loan) and prompts the user for monthly income metrics to evaluate basic affordability.
 
@@ -51,7 +54,8 @@ Below are specific conversation simulations mapped directly to the system platfo
 * **User Utterance:** *"how to calculate emi"*
 * **Intent Mapped:** `EMI_Calculator`
 
-![EMI Calculator Intent Screenshot](emi.jpg)
+<img width="1600" height="900" alt="emi jpg" src="https://github.com/user-attachments/assets/24c7e680-77b3-4f86-a693-9b33b5f13d21" />
+
 
 * **Agent Response:** Outlines monthly amortization dynamics. Employs real-world lookup values (e.g., a sample principal of ₹10,00,000 at 9% interest for 10 years maps to an estimated monthly payment of ~₹12,668).
 
@@ -59,7 +63,8 @@ Below are specific conversation simulations mapped directly to the system platfo
 * **User Utterance:** *"credit score"*
 * **Intent Mapped:** `Credit_Score_Advisor`
 
-![Credit Score Advisor Intent Screenshot](credit.jpg)
+<img width="1600" height="900" alt="credit jpg" src="https://github.com/user-attachments/assets/033d9bd4-62ee-4aaf-8a4a-ae23d89b8839" />
+
 
 * **Agent Response:** Returns tier brackets utilized by lending institutions:
   * **Excellent:** 750 and above
